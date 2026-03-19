@@ -38,24 +38,84 @@ name:         Sreekanth Sangala
 role:         DevOps Engineer / System Engineer
 company:      Venturesoft.ai
 location:     Bengaluru, Karnataka, India
-experience:   ~2 Years in Cloud & DevOps
+experience:   ~2 Years in Cloud Infrastructure & DevOps
 education:    B.Tech – Computer Science & Engineering
               JNTU Anantapur (2020 – 2024)
 email:        sangala2003@gmail.com
 github:       github.com/Sangala632
+linkedin:     linkedin.com/in/sreekanth-sangala
+focus:        Cloud-Native · CI/CD · Container Orchestration · Observability
 ```
 
-> 🚀 **DevOps Engineer** with ~2 years of hands-on experience in cloud infrastructure, container orchestration, CI/CD automation, and system operations. Currently building and maintaining production-grade cloud environments at **Venturesoft.ai**, focused on high availability, scalability, and operational efficiency.
+👋 Hey there! I'm **Sreekanth Sangala** — a passionate **DevOps & Cloud Engineer** from Bengaluru, India.
+
+I specialize in **designing, deploying, and maintaining resilient cloud infrastructure** on AWS, with a strong focus on containerization, automation, and observability. My journey spans from writing full-stack applications to managing production-grade Kubernetes clusters — giving me a well-rounded view of the entire software delivery lifecycle.
+
+<br/>
+
+### 🔑 What Defines My Work
+
+| 💡 Area | 🛠️ What I Do |
+|---|---|
+| ☁️ **Cloud Infrastructure** | Design & operate AWS environments — EC2, EKS, VPC, Route53, S3, DynamoDB, CloudWatch |
+| 🐳 **Container Orchestration** | Deploy scalable workloads on **Kubernetes (EKS)** using **Helm charts** & manifests |
+| ⚙️ **CI/CD Pipelines** | Automate build & deploy flows with **Jenkins** & **GitHub Actions** |
+| 🏗️ **Infrastructure as Code** | Provision resources via **Terraform** & manage config with **Ansible** |
+| 📊 **Observability** | Monitor health, track metrics & resolve alerts with **Prometheus**, **Grafana** & **Site24x7** |
+| 🔧 **Scripting & Automation** | Write **Bash** & **Python** scripts to reduce toil & speed up deployments |
+| 🌐 **Full Stack Background** | Prior experience building web apps — bridging Dev & Ops perspectives naturally |
+
+<br/>
+
+### 🚀 My Journey So Far
+
+```
+🎓 2020       – Started B.Tech in Computer Science @ JNTU Anantapur
+🏛️ Jan 2024  – Contributed as Future Skill Expert, Government of Andhra Pradesh
+💻 May 2024  – Joined KODNET as Full Stack Developer, built production web apps
+⚙️ Mar 2025  – Leveled up to System Engineer (DevOps) @ Venturesoft.ai
+☁️ Present   – Managing cloud infra, EKS clusters, CI/CD & monitoring at scale
+```
+
+<br/>
+
+### 🎯 Current Focus
+- 🔭 Deepening expertise in **Kubernetes internals**, **GitOps (ArgoCD)**, and **service mesh**
+- 📚 Exploring **AWS Solutions Architect** & **CKA** certifications
+- 🛠️ Building automation tooling to eliminate manual ops overhead
+- 🤝 Contributing to DevOps open-source projects and community discussions
 
 ---
 
 ## 🏢 Work Experience
 
-| 🏷️ Role | 🏢 Company | 📅 Duration |
-|---|---|---|
-| ⚙️ System Engineer (DevOps) | Venture Softtech (venturesoft.ai) | Mar 2025 – Present |
-| 💻 Full Stack Developer | KODNET | May 2024 – Dec 2024 |
-| 🎓 Future Skill Expert | Government of Andhra Pradesh | Jan 2024 – Apr 2024 |
+### ⚙️ System Engineer (DevOps) — Venture Softtech · *Mar 2025 – Present*
+> *Bengaluru, Karnataka, India*
+
+- 🔍 **Monitor** production infrastructure and application services across AWS cloud environments to ensure SLA-level uptime and performance
+- 🐛 **Troubleshoot** Linux servers, VPC networking, DNS issues, and application failures with thorough root cause analysis
+- ☁️ **Operate AWS** — EC2, EKS, ECR, VPC, Route53, S3, DynamoDB, CloudWatch, CloudTrail
+- 🐳 **Manage containerized workloads** on Kubernetes (EKS) using Helm charts and rolling updates for zero-downtime deployments
+- 🏗️ **Provision infrastructure** using Terraform and automate configurations with Ansible
+- 🔄 **Maintain CI/CD pipelines** using Jenkins & GitHub Actions — automating test, build, and deploy stages
+- 📊 **Drive observability** using Prometheus metrics, Grafana dashboards, and Site24x7 alerting
+- 🤖 **Write Bash & Python scripts** to automate repetitive operational workflows and improve deployment speed
+
+---
+
+### 💻 Full Stack Developer — KODNET · *May 2024 – Dec 2024*
+> *Bengaluru, Karnataka, India*
+
+- Built and maintained full-stack web applications, strengthening understanding of the complete software delivery lifecycle
+- Worked across frontend and backend layers — providing a strong Dev perspective that enhances DevOps decision-making
+- Collaborated with cross-functional teams on production deployments and application performance
+
+---
+
+### 🏛️ Future Skill Expert — Government of Andhra Pradesh · *Jan 2024 – Apr 2024*
+
+- Recognized as a **Future Skill Expert** under a Government of Andhra Pradesh tech initiative
+- Participated in upskilling programs and contributed to digital skill development efforts
 
 ---
 
