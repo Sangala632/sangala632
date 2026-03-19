@@ -47,9 +47,19 @@ linkedin:     linkedin.com/in/sreekanth-sangala
 focus:        Cloud-Native · CI/CD · Container Orchestration · Observability
 ```
 
-👋 Hey there! I'm **Sreekanth Sangala** — a passionate **DevOps & Cloud Engineer** from Bengaluru, India.
+I'm **Sreekanth Sangala** — a results-driven **DevOps & Cloud Infrastructure Engineer** based in Bengaluru, India, with ~2 years of hands-on experience delivering stable, scalable, and automated cloud environments.
 
-I specialize in **designing, deploying, and maintaining resilient cloud infrastructure** on AWS, with a strong focus on containerization, automation, and observability. My journey spans from writing full-stack applications to managing production-grade Kubernetes clusters — giving me a well-rounded view of the entire software delivery lifecycle.
+I bring a strong engineering mindset to every layer of infrastructure — from **provisioning cloud resources with Terraform** and **orchestrating containerized workloads on Kubernetes (EKS)**, to **building CI/CD pipelines** that accelerate software delivery and **maintaining observability stacks** that keep production systems healthy around the clock.
+
+What sets me apart is a **full-stack development background** that gives me genuine empathy for developers — I understand what teams need to ship fast, and I build the infrastructure that makes it possible. I don't just keep systems running; I focus on **eliminating toil through automation**, improving deployment reliability, and enabling engineering teams to move with confidence.
+
+Currently at **Venturesoft.ai**, I work across AWS cloud operations, container orchestration, infrastructure automation, and monitoring — contributing directly to the availability and performance of production services.
+
+- 🔹 **Cloud-First Mindset** — I design for scalability, fault tolerance, and cost efficiency on AWS from the ground up
+- 🔹 **Automation Advocate** — I believe anything done twice should be scripted; Bash, Python, and IaC are my tools of choice
+- 🔹 **Reliability Focused** — Observability isn't an afterthought — Prometheus, Grafana & Site24x7 are central to how I work
+- 🔹 **Continuous Learner** — Actively pursuing AWS Solutions Architect & CKA certifications to deepen cloud-native expertise
+- 🔹 **Collaborative Engineer** — I work closely with dev, QA, and product teams to align infrastructure with business goals
 
 <br/>
 
@@ -73,7 +83,7 @@ I specialize in **designing, deploying, and maintaining resilient cloud infrastr
 🎓 2020       – Started B.Tech in Computer Science @ JNTU Anantapur
 🏛️ Jan 2024  – Contributed as Future Skill Expert, Government of Andhra Pradesh
 💻 May 2024  – Joined KODNET as Full Stack Developer, built production web apps
-⚙️ Mar 2025  – Leveled up to System Engineer (DevOps) @ Venturesoft.ai
+🚀 Mar 2025  – Joined as DevOps Engineer @ Venturesoft.ai
 ☁️ Present   – Managing cloud infra, EKS clusters, CI/CD & monitoring at scale
 ```
 
@@ -89,17 +99,17 @@ I specialize in **designing, deploying, and maintaining resilient cloud infrastr
 
 ## 🏢 Work Experience
 
-### ⚙️ System Engineer (DevOps) — Venture Softtech · *Mar 2025 – Present*
+### ⚙️ DevOps Engineer — Venture Softtech · *Mar 2025 – Present*
 > *Bengaluru, Karnataka, India*
 
-- 🔍 **Monitor** production infrastructure and application services across AWS cloud environments to ensure SLA-level uptime and performance
-- 🐛 **Troubleshoot** Linux servers, VPC networking, DNS issues, and application failures with thorough root cause analysis
-- ☁️ **Operate AWS** — EC2, EKS, ECR, VPC, Route53, S3, DynamoDB, CloudWatch, CloudTrail
-- 🐳 **Manage containerized workloads** on Kubernetes (EKS) using Helm charts and rolling updates for zero-downtime deployments
-- 🏗️ **Provision infrastructure** using Terraform and automate configurations with Ansible
-- 🔄 **Maintain CI/CD pipelines** using Jenkins & GitHub Actions — automating test, build, and deploy stages
-- 📊 **Drive observability** using Prometheus metrics, Grafana dashboards, and Site24x7 alerting
-- 🤖 **Write Bash & Python scripts** to automate repetitive operational workflows and improve deployment speed
+- 🔍 Own the **end-to-end health of production environments** — proactively identifying bottlenecks, responding to incidents, and ensuring cloud-based applications meet SLA-level availability targets
+- 🐛 Lead **root cause analysis** for complex infrastructure failures across Linux servers, VPC networking, DNS resolution, and application layers — turning incidents into permanent fixes and post-mortems into process improvements
+- ☁️ Take **day-to-day ownership of AWS cloud operations** — keeping compute, networking, storage, and database layers running optimally while supporting new service onboarding and capacity planning
+- 🐳 Drive **container reliability at scale** — managing Kubernetes (EKS) clusters with Helm-based deployments, executing rolling updates and rollbacks to achieve zero-downtime releases in production
+- 🏗️ Build **repeatable, version-controlled infrastructure** using Terraform so the environment is consistent, auditable, and recoverable — while using Ansible to enforce configuration standards across fleets of servers
+- 🔄 Engineer **CI/CD pipelines** with Jenkins and GitHub Actions that take code from commit to production automatically — reducing manual deployment effort and cutting release cycle times significantly
+- 📊 Maintain **full-stack observability** using Prometheus for metrics collection, Grafana for real-time dashboards, and Site24x7 for uptime alerting — ensuring the team always has visibility before users are impacted
+- 🤖 Continuously **eliminate toil through automation** — writing Bash and Python scripts that replace manual, error-prone operational tasks with reliable, repeatable processes that run faster and scale better
 
 ---
 
@@ -121,15 +131,32 @@ I specialize in **designing, deploying, and maintaining resilient cloud infrastr
 
 ## 🔭 What I Do @ Venturesoft.ai
 
+> At Venturesoft.ai, I work at the intersection of **cloud operations, automation, and reliability engineering** — keeping production systems highly available while continuously improving the speed and safety of software delivery.
+
 ```
-✅ Monitor production infrastructure & cloud-based applications for high availability
-✅ Troubleshoot Linux servers, networking & application services (RCA & incident resolution)
-✅ Manage AWS infrastructure — EC2, VPC, Route53, S3, DynamoDB & more
-✅ Deploy & manage containerized workloads using Docker & Kubernetes (EKS) + Helm
-✅ Automate infrastructure with Terraform & Ansible (IaC & Configuration Management)
-✅ Build & maintain CI/CD pipelines using Jenkins & GitHub Actions
-✅ Maintain observability with Prometheus, Grafana & Site24x7
-✅ Write Bash & Python scripts to automate operational tasks & deployments
+✅ Keep production always-on   — Monitor cloud infrastructure 24/7, respond to alerts fast,
+                                  and resolve incidents before they impact end users
+
+✅ Turn failures into learnings — Debug complex Linux, networking & app issues with structured
+                                  RCA so the same problem never happens twice
+
+✅ Run AWS at scale            — Manage EC2, EKS, VPC, Route53, S3, DynamoDB & more —
+                                  keeping every layer healthy, secure & cost-efficient
+
+✅ Ship containers with confidence — Orchestrate Kubernetes (EKS) workloads with Helm,
+                                     enabling teams to deploy & roll back without downtime
+
+✅ Make infra reproducible     — Write Terraform modules & Ansible playbooks so every
+                                  environment is consistent, auditable & disaster-recoverable
+
+✅ Automate delivery pipelines — Build Jenkins & GitHub Actions workflows that move code
+                                  from commit to production with zero manual steps
+
+✅ Give teams full visibility  — Build Prometheus + Grafana dashboards & Site24x7 alerts
+                                  so engineers always see what's happening before users do
+
+✅ Eliminate toil at the root  — Replace manual, error-prone tasks with Bash & Python
+                                  scripts that are faster, safer & infinitely repeatable
 ```
 
 ---
