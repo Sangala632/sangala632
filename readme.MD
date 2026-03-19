@@ -11,7 +11,7 @@
 <br/>
 
 <!-- Profile Badges -->
-<a href="https://www.linkedin.com/in/sreekanthsangala">
+<a href="https://www.linkedin.com/in/sreekanth-sangala/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:sangala2003@gmail.com">
@@ -187,7 +187,7 @@ Feel free to reach out for **mentoring**, **tech discussions**, or **opportuniti
 
 <br/>
 
-<a href="https://www.linkedin.com/in/sreekanthsangala">
+<a href="https://www.linkedin.com/in/sreekanth-sangala/">
   <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 &nbsp;
